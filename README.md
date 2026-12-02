@@ -57,7 +57,7 @@ Remove it once GNOME Shell fixes #9553.
 
 ## Requirements
 
-GNOME Shell 46 to 50.
+GNOME Shell 46 to 50. Tested on GNOME Shell 50.1 (Ubuntu 26.04, Wayland).
 
 ## Installation
 
