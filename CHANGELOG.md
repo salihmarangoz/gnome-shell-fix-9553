@@ -9,6 +9,14 @@ About. Add changes under **Unreleased** as you make them;
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-02
+
+### Changed
+
+- Read the screen shield's public `locked` and `active` properties instead of
+  its private fields, so the extension relies on three private parts of GNOME
+  Shell instead of five. No change in behavior.
+
 ## [0.0.1] - 2026-12-02
 
 ### Added
