@@ -49,9 +49,9 @@ gnome-settings-daemon then turns the display off.
   is where the fix is needed. It does not touch authentication or unlocking.
 - When it fixes a lock, it writes one line to the journal:
   `journalctl -o cat /usr/bin/gnome-shell | grep 9553`
-- It uses private parts of GNOME Shell's screen shield (`_longLightbox`,
-  `_lockScreenState`, `_isLocked`, `_isActive`, `_setActive`), checked in the
-  GNOME Shell 46, 47, 48, 49 and 50 sources.
+- Besides the screen shield's public `locked` and `active`, it uses three
+  private parts of it (`_longLightbox`, `_lockScreenState`, `_setActive`),
+  checked in the GNOME Shell 46, 47, 48, 49 and 50 sources.
 
 Remove it once GNOME Shell fixes #9553.
 
