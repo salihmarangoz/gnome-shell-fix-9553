@@ -9,6 +9,8 @@ About. Add changes under **Unreleased** as you make them;
 
 ## [Unreleased]
 
+## [0.0.1] - 2026-12-02
+
 ### Added
 
 - Turn the display off when a locked session goes idle after a manual lock
