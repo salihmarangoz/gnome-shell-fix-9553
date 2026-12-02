@@ -1,0 +1,16 @@
+{
+  "name": "gnome-shell-fix-9553",
+  "version": "0.0.0",
+  "private": true,
+  "description": "GNOME Shell extension that turns the display off after a manual lock interrupted by input (gnome-shell#9553)",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@girs/gnome-shell": "50.0.4",
+    "typescript": "~5.9.3"
+  }
+}

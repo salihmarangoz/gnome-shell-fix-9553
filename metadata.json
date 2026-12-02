@@ -1,0 +1,18 @@
+{
+  "uuid": "gnome-shell-fix-9553@salihmarangoz.github.io",
+  "name": "GNOME Shell Fix 9553",
+  "description": "Turns the display off after a manual lock, even when the mouse or keyboard was touched right after locking.\n\nWorks around GNOME Shell issue #9553: if input arrives during the short fade to black after Super+L or the menu's Lock, the lock screen never becomes active, so the display stays on until you unlock. When the locked session goes idle, this extension makes the lock screen active, as GNOME Shell does after an uninterrupted lock, and the display turns off.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "session-modes": [
+    "user",
+    "unlock-dialog"
+  ],
+  "version-name": "0.0.1",
+  "url": "https://github.com/salihmarangoz/gnome-shell-fix-9553"
+}
